@@ -1,0 +1,34 @@
+{
+  "name": "mini-printer-pos-bluetooth",
+  "version": "1.0.0",
+  "description": "Mini Printer POS Bluetooth (YHK/X6) para boletas y facturas con Web Bluetooth + ESC/POS.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "bluetooth",
+    "web-bluetooth",
+    "escpos",
+    "mini-printer",
+    "pos",
+    "pos-printer",
+    "receipt-printer",
+    "ticket-printer",
+    "invoice-printer",
+    "bluetooth-printer",
+    "57mm",
+    "thermal-printer",
+    "yhk",
+    "x6",
+    "boleta",
+    "factura"
+  ],
+  "license": "MIT"
+}
